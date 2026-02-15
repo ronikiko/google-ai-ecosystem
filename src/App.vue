@@ -33,7 +33,8 @@ const isGraph = computed(() => route.path === '/');
 
     <footer class="footer">
       <p>created by ronikiko</p>
-      <a href="https://github.com/ronikiko" target="_blank" rel="noopener noreferrer" class="github-link">
+      <a href="https://github.com/ronikiko/google-ai-ecosystem" target="_blank" rel="noopener noreferrer"
+        class="github-link">
         <Github size="20" />
       </a>
     </footer>
