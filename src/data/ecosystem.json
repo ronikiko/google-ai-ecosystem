@@ -1,0 +1,154 @@
+[
+	{
+		"id": "gemini-3-flash",
+		"name": "Gemini 3 Flash",
+		"category": "Models",
+		"description": "Frontier intelligence built for speed efficiency",
+		"icon": "Zap",
+		"link": "https://deepmind.google/technologies/gemini/"
+	},
+	{
+		"id": "gemini-3-flash-lite",
+		"name": "Gemini 3 Flash Lite",
+		"category": "Models",
+		"description": "Even faster intelligence built for speed",
+		"icon": "ZapOff",
+		"link": "https://deepmind.google/technologies/gemini/"
+	},
+	{
+		"id": "gemini-3-pro",
+		"name": "Gemini 3 Pro",
+		"category": "Models",
+		"description": "Most advanced reasoning model from Google",
+		"icon": "Brain",
+		"link": "https://deepmind.google/technologies/gemini/"
+	},
+	{
+		"id": "gemini",
+		"name": "Gemini",
+		"category": "Models",
+		"description": "Deeper thinking model for agent enabled deepresearch",
+		"icon": "Sparkles",
+		"link": "https://gemini.google.com"
+	},
+	{
+		"id": "gemma",
+		"name": "Gemma",
+		"category": "Models",
+		"description": "Lightweight open models from deepmind research",
+		"icon": "Box",
+		"link": "https://ai.google.dev/gemma"
+	},
+	{
+		"id": "veo-3.1",
+		"name": "Veo 3.1",
+		"category": "Video",
+		"description": "Highest quality video generation from text",
+		"icon": "Video",
+		"link": "https://deepmind.google/technologies/veo/"
+	},
+	{
+		"id": "flow",
+		"name": "Flow",
+		"category": "Video",
+		"description": "Cinematic clips and scenes storytelling tool",
+		"icon": "Film",
+		"link": "https://labs.google/flow/about"
+	},
+	{
+		"id": "google-vids",
+		"name": "Google Vids",
+		"category": "Video",
+		"description": "AI powered video creation for work",
+		"icon": "PlayCircle",
+		"link": "https://workspace.google.com/products/vids/"
+	},
+	{
+		"id": "stitch",
+		"name": "Stitch",
+		"category": "Design",
+		"description": "Turn prompts into complex UI designs",
+		"icon": "Layout",
+		"link": "https://stitch.withgoogle.com/"
+	},
+	{
+		"id": "whisk",
+		"name": "Whisk",
+		"category": "Design",
+		"description": "Images as prompts to visualize ideas",
+		"icon": "Image",
+		"link": "https://labs.google/fx"
+	},
+	{
+		"id": "nanobanana",
+		"name": "Nanobanana",
+		"category": "Design",
+		"description": "Image generation using Gemini reasoning knowledge",
+		"icon": "Banana",
+		"link": "https://deepmind.google/models/gemini-image/"
+	},
+	{
+		"id": "gemini-cli",
+		"name": "Gemini CLI",
+		"category": "Coding",
+		"description": "Open source agent bringing Gemini models to your terminal",
+		"icon": "Terminal",
+		"link": "https://ai.google.dev/"
+	},
+	{
+		"id": "antigravity",
+		"name": "Antigravity",
+		"category": "Coding",
+		"description": "AI powered IDE with autonomous agents",
+		"icon": "Code",
+		"link": "https://antigravity.google/"
+	},
+	{
+		"id": "jules",
+		"name": "Jules",
+		"category": "Coding",
+		"description": "Asynchronous coding assistant for repositories",
+		"icon": "GitBranch",
+		"link": "https://jules.google/"
+	},
+	{
+		"id": "google-adk",
+		"name": "Google ADK",
+		"category": "AI Agents",
+		"description": "Framework for developing scalable AI agents",
+		"icon": "Cpu",
+		"link": "https://ai.google.dev/"
+	},
+	{
+		"id": "google-a2a",
+		"name": "Google A2A",
+		"category": "AI Agents",
+		"description": "Multi-Agent communication protocol irrespective of frameworks",
+		"icon": "Network",
+		"link": "https://codelabs.developers.google.com/intro-a2a-purchasing-concierge#1"
+	},
+	{
+		"id": "filesearch-api",
+		"name": "FileSearch API",
+		"category": "AI Agents",
+		"description": "Use and entire pre-built configurable RAG pipeline simply from an API",
+		"icon": "Search",
+		"link": "https://ai.google.dev/"
+	},
+	{
+		"id": "notebook-lm",
+		"name": "Notebook LM",
+		"category": "Research",
+		"description": "AI powered research assistant organizing ideas",
+		"icon": "BookOpen",
+		"link": "https://notebooklm.google/"
+	},
+	{
+		"id": "pomelli",
+		"name": "Pomelli",
+		"category": "Research",
+		"description": "Generates ideas on brand social campaigns",
+		"icon": "PenTool",
+		"link": "https://labs.google.com/pomelli/about/"
+	}
+]
